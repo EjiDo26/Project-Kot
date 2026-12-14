@@ -9,9 +9,16 @@ header {
     font-family: "Oswald", sans-serif;
     font-optical-sizing: auto;
     font-weight: 100px;
-    font-size: 40px;
+    font-size: 45px;
     font-style: normal;
     margin-top: 20px;
+}
+.heronotittle2{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100px;
+    font-size: 45px;
+    font-style: normal;
 }
 .logotip{
     width: 50px;
@@ -39,8 +46,20 @@ header {
 .banner{
     max-width: 580px;
     line-height: 1.5;
-    border: 1px solid #000000;
-    margin-top: 100px;
+    /*border: 1px solid #000000;*/
+    margin-top: 20px;
+    margin-left: 20px;
+    
+}
+.bannerall{
+    background: linear-gradient(90deg, #FFFFFF 0%, #F4F8FF 45%, #E3EEFF 100%);
+}
+.heronotittle{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    color: #413f3ff3;
 }
 .Uclugi{
     color: rgb(24, 103, 207);
