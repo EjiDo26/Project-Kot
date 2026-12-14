@@ -4,12 +4,19 @@ let Div=document.querySelectorAll("div")
 Div.textContent ="Ответы"
 let n=document.querySelector(".popularQ")
 n.textContent ="Вопросы"*/
+let over = document.querySelector("div.over")
+let form = document.querySelector("#form")
 function onClick(){
-    console.log("clicked")
+    over.classList.remove("hidden")
 }
-let button=document.querySelector("button")
+over.addEventListener("click", function(){
+    over.classList.add("hidden")
+})
+let button=document.querySelector("button.button")
 button.addEventListener("click", onClick)
-
+form.addEventListener("click", function (event){
+    event.stopPropagation()
+})
 
 
 

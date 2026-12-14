@@ -1,0 +1,88 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    height: 10%;
+}
+.herotittle{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100px;
+    font-size: 40px;
+    font-style: normal;
+    margin-top: 20px;
+}
+.logotip{
+    width: 50px;
+    height: auto;
+    display: block;
+}
+.logo{
+    font-family: "Fjalla One", sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    font-style: normal;
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 4px;
+}
+.hedr{
+    display: flex;
+    flex-direction: row;
+
+}
+.mail{
+    width: 24px;
+    height: auto;
+}
+.banner{
+    max-width: 580px;
+    line-height: 1.5;
+    border: 1px solid #000000;
+    margin-top: 100px;
+}
+.Uclugi{
+    color: rgb(24, 103, 207);
+    padding: 50px;
+    margin: 50px;
+    justify-content: center;
+    border: 3px solid #8dc6ed;
+    width: 250px;
+    height: 200px;
+    /*width: 20%;
+    height: 200px;*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 1.5s 0.07s;
+    border-radius: 16px;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.Uclugi:hover{
+    transform: translateY(-15px);
+    transition: all 1s 0.05s;
+    
+}
+.menu{
+    display: flex;
+    gap: 20px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    color: #413f3ff3;
+
+}
+a{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    color: #413f3ff3;
+}
+.line{
+    border-bottom: 1.5px solid #413f3f74;
+}
